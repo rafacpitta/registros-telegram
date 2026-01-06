@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "registros-telegram",
+  "private_key_id": "898d9a3e7b14aa7a75aef98fdf3693e86fe1fb47",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCVt86NUSDxVDuE\nfMr44dwLvC/Zc7I4PbNcWIiajJghcX1kgUAY0/qZLmOZ885/O/yu+wugL/MVRMoE\nUhhUlXE3jydGc8+lph28psNlx+NXcRTWL6vhxOFbNcy8RuRcYoHuj/7A21EEZh5m\n3H6Xw+Fzm+O0Calia3NQqRYDaN6rPqD45zdJzTgntIEtfR2em79vtd3KSPdgoIFS\n+ShTJ0G+Lijw5XCXO0KK5EZtQo5NHloBa+KEsc4u1B6p5sfC/T64dS0DU9tUAm+7\nLp4FBCIc3W6CxyMYWsLJ79Qe8U2dJslkAnwPKOj9pDdLDvpK+tyNDBOyZpXOqEt3\ntop8ZQv3AgMBAAECggEACYV2IX7tKTvR9H6FNVJpI+aUum+vqqujL6EXwDsRumAV\nI+JOY7sovuYi18RtYk0RKEWh5c7hgX2YRVxn3LU2TTIRmDA+899pGQ7CnW3wCNG8\nYVSzHyQIsDwZ0vLFN2oyWNbCfPGq/ix1DCtDR76MJMXfXhtBMOz5bpdE5Z7yjjxP\n/fSPr0EmLctp7CNpaaEDvbm/lvfsaHhYWlCiwidD+mu/4P0AWTT9x0X+kDFeClMg\nil9KtD4XekFBXi8g0haObrwtOeA7Yflupyrh9bWXCOvRa4NXtgyTSH1ii0UukLjQ\nn80frgddcm3R/ktNIJjf3QDVjYHjP+DGybznrLFM0QKBgQDIAjp+OTARM6A2uVNW\nbItXK2R3UFcbgm2TRIkVuYXuWCZODumZKbRbgLOvFiO3WhnIZA8ouVePGqL1XbH+\ndso4RVYv4MG10ZuoTlb0eviwrDj7TQ4eqGZL/FI/kuuocTOcPGpWmi0xuF5anTGI\nALnFK1mMKsLOBMZGHzCNLyFXMQKBgQC/oXUgbikox3Ms/POkGaSL7bPFIDSKeARM\n52JCHQW2mFzoPOL5rcEcms2jiq3Or7Vp0BEZcBH/6jnYWJ0ks7RMZxCzPXyklJqv\nBiGOalj0NV5A55uFRz6nE9eaLZdRyTB8XMqtj36j3Qg/3rVxzg6nyK5ZZpuyofI8\njcPeOeMbpwKBgQCXfZCeYGR28vpr2K01rZtQ2A4NjS2dKYojXGrUqKO35s6Emyj2\nGK+CCxaODB/bVYRn0tnkh5W5T3yUinYx/fmm62WfeAZg17WlokicfrP05U13kmKa\neASbky8c9gRGng9wTBZjJ/4JRdM5oQyOLbaHkBEQaKcKcnVXUXJtzX/cUQKBgBwe\nxEJDCBUs13DlmZceEDBcbEHkDPG41OC4H4oWGi2GRDPsI16CKdFZwg1an1CyJgvl\n9WxnLq0AIQbnUf/9wtpnUWMMBctc5yoB21C7uFv1rOQXWJIBN2drGPtN72OYA15s\ne21mni3LlJdSxgtyMmJap4ME9JoM+6/5GaH1mqcHAoGBAL9j74hgtUtTeK5Yxi2W\nR4iuVJ5i8YEyVNLrCK369ICLOEIuVNzdKFKbExNu+Dsf/Dbf3ODdProgBQYPcOQ/\nWMwEivSfzOoHeNXT4ntJLvo7LfQvwSrDIZR4giTKIZSG40wAtpjXcKR/jUsORQXW\nd+RRVHyu91FiqQx7Bxo2Q46M\n-----END PRIVATE KEY-----\n",
+  "client_email": "registros-telegrambot@registros-telegram.iam.gserviceaccount.com",
+  "client_id": "110027943235535771770",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/registros-telegrambot%40registros-telegram.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
